@@ -38,6 +38,8 @@ $env:GEMINI_API_KEY="your key"        # Windows PowerShell
 python -m agent "Your SBI KYC expired. Update at http://sbi-kyc.example"
 ```
 
+If it gets stuck or shows an error, run `python agent/check_gemini.py`. It checks your key and finds a free model that answers.
+
 Never put the key in a file that you commit. Set `GEMINI_MODEL` to try another model.
 
 ## Evaluation
