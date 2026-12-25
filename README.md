@@ -56,6 +56,12 @@ flowchart LR
 
 It mostly misses scams that sound like ordinary conversation, such as a caller asking you to "read out the number that came".
 
+## LLM agent
+
+[`agent/`](agent/README.md) is an optional command-line version in which an LLM investigates the message. It retrieves similar examples, calls tools for links and the classifier, and must quote its evidence. An evaluation script compares it with the model above.
+
+The agent sends the message to the Gemini API. The web app does not, and still runs fully in your browser.
+
 ## Data
 
 - **Public:** [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) by Almeida, Hidalgo and Yamakami (CC BY 4.0). The training script downloads it.
