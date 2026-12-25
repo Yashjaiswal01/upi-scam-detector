@@ -1,0 +1,268 @@
+label	type	text
+scam	kyc	Dear customer your SBI account will be blocked today. Please update your PAN card immediately click http://sbi-pan.example/kyc
+scam	kyc	Your Paytm KYC has expired. Account will be suspended in 24 hours. Call 9000000001 to complete KYC now
+scam	kyc	HDFC Bank alert: Your net banking is locked due to incomplete KYC. Verify here hdfc-verify.example/login
+scam	kyc	Dear user your bank account is on hold as Aadhaar is not linked. Update now or account will be closed http://aadhar-link.example
+scam	kyc	Aapka bank khata aaj raat band ho jayega. KYC update karne ke liye turant call kare 9000000002
+scam	kyc	Final reminder! Your wallet KYC is pending. Complete within 2 hours to avoid permanent block. Contact KYC officer 9000000003
+scam	kyc	प्रिय ग्राहक आपका बैंक खाता आज बंद हो जाएगा। केवाईसी अपडेट करने के लिए तुरंत 9000000004 पर कॉल करें
+scam	kyc	ICICI user, your debit card has been deactivated because PAN not updated. Reactivate: http://icici-card.example/pan
+scam	otp	Sir I am calling from bank head office, please share the OTP you just received to cancel the wrong transaction
+scam	otp	Your card reward points worth Rs 5899 expire today. Send card number, CVV and OTP to redeem
+scam	otp	I have sent a 6 digit code to your number by mistake, please forward it to me urgently
+scam	otp	Bank se bol raha hu, aapke number par OTP aaya hoga, jaldi bataiye warna paise kat jayenge
+scam	otp	To stop the unauthorised payment of Rs 25,000 reply with your UPI PIN and OTP
+scam	otp	Your credit card limit is increased to 2 lakh. To activate tell the OTP to our executive on call
+scam	otp	आपके कार्ड के रिवॉर्ड पॉइंट आज खत्म हो रहे हैं। पॉइंट पाने के लिए ओटीपी बताएं
+scam	otp	WhatsApp verification: send us the code you got by SMS or your account will be deleted
+scam	refund	Hi I sent Rs 5000 to your number by mistake on GPay. Please return it to my UPI id rahul22@okbank
+scam	refund	You have received Rs 2,000 cashback! Open the request and enter your UPI PIN to receive the money in your account
+scam	refund	Scan this QR code and enter PIN to get your refund of Rs 1499 instantly
+scam	refund	Dear buyer your order refund of Rs 3,250 is pending. Click the link and approve the request to get money http://refund-pay.example
+scam	refund	Main army se hu, aapka sofa kharidna hai. QR code bhej raha hu, scan karke PIN dalo paise aa jayenge
+scam	refund	PhonePe reward: You won a scratch card of Rs 4999. Tap to collect and enter PIN phonepe-reward.example
+scam	refund	Bhai galti se aapke account me 3000 rupaye chale gaye, please wapas bhej do, mummy hospital me hai
+scam	refund	Your electricity bill was paid twice. Accept collect request of Rs 1840 to get the refund
+scam	electricity	Dear consumer your electricity power will be disconnected tonight at 9.30 pm because your previous month bill was not updated. Please contact our electricity officer 9000000005 immediately
+scam	electricity	Aaj raat 10 baje aapki bijli kat jayegi. Pichla bill update nahi hai. Turant is number par call kare 9000000006
+scam	electricity	Electricity department notice: meter will be cut today. Download the bill update app from http://bijli-app.example and pay Rs 10
+scam	electricity	बिजली विभाग: आज रात 9 बजे आपका कनेक्शन काट दिया जाएगा। तुरंत अधिकारी से संपर्क करें 9000000007
+scam	electricity	Your gas connection will be stopped tonight as last bill not updated in system. Call gas officer 9000000008
+scam	courier	India Post: Your parcel could not be delivered due to incomplete address. Update within 12 hours http://indiapost-in.example/a
+scam	courier	Your package is held at the warehouse. Pay Rs 25 redelivery fee to avoid return: post-parcel.example/pay
+scam	courier	FedEx: illegal items found in parcel booked with your Aadhaar. Press 9 to speak with Mumbai cyber police
+scam	courier	Customs department: your friend sent you a gift parcel from London. Pay clearance charge Rs 18,500 to release it
+scam	courier	Aapka courier ruk gaya hai. Address sahi karne ke liye link par click kare aur 5 rupaye pay kare http://courier-fix.example
+scam	courier	Delivery failed twice. Confirm your address and card details here to schedule again http://track-pkg.example
+scam	arrest	This is CBI officer. A money laundering case is registered on your Aadhaar. You are under digital arrest, stay on video call and do not tell anyone
+scam	arrest	Mumbai Police cyber cell: arrest warrant issued in your name. Transfer Rs 98,000 to RBI safe account for verification
+scam	arrest	TRAI notice: your mobile number is used in illegal activity. All numbers will be blocked in 2 hours. Press 1 to talk to officer
+scam	arrest	Aapke naam par drugs case hai. Giraftari se bachne ke liye turant video call join kare aur paise jama kare
+scam	arrest	Your son is caught by police in a serious case. Send Rs 50,000 now on this UPI to release him, do not disconnect
+scam	arrest	सीबीआई नोटिस: आपके आधार पर मनी लॉन्ड्रिंग का केस दर्ज है। गिरफ्तारी से बचने के लिए तुरंत पैसे ट्रांसफर करें
+scam	arrest	Narcotics department has found your bank account linked with crime. Move your money to government account to check it is clean
+scam	job	Part time job! Earn Rs 3000 to 8000 daily from home by liking YouTube videos. Message on WhatsApp 9000000009
+scam	job	Congratulations, your resume is selected. Pay Rs 1,500 registration fee to confirm your job at the airport
+scam	job	Amazon work from home hiring. Salary Rs 45,000 per week no experience. Contact HR on Telegram now
+scam	job	Ghar baithe roz 5000 kamaye. Sirf mobile chahiye. Abhi WhatsApp kare 9000000010
+scam	job	You completed 3 tasks and earned Rs 750. Deposit Rs 5,000 to unlock premium tasks and get 40% commission
+scam	job	Data entry job 100% genuine. Pay refundable security deposit of Rs 2,499 and start today
+scam	job	घर बैठे रोज 5000 रुपये कमाएं। वीडियो लाइक करें और पैसे पाएं। अभी व्हाट्सएप करें 9000000011
+scam	job	Hi, I am Priya from a digital marketing company. We pay Rs 150 for each hotel review. Are you interested in easy money?
+scam	lottery	Congratulations!! Your number has won Rs 25 lakh in KBC lottery. Call manager on WhatsApp 9000000012 to claim
+scam	lottery	You are the lucky winner of iPhone 16. Pay only Rs 499 delivery charge to claim your prize http://lucky-win.example
+scam	lottery	Mubarak ho! Aapka number lucky draw me select hua hai. 10 lakh ka inaam pane ke liye processing fee bheje
+scam	lottery	Dear winner, your email won 5 crore in the RBI international draw. Send your bank details and passport copy
+scam	lottery	बधाई हो! आपने 25 लाख की लॉटरी जीती है। इनाम पाने के लिए टैक्स जमा करें और इस नंबर पर कॉल करें 9000000013
+scam	lottery	Flipkart Big sale lucky spin! You won a Tata Safari car. Share with 10 friends and click to claim http://spin-gift.example
+scam	loan	Instant loan of Rs 5,00,000 approved without documents. Pay Rs 1,999 processing fee to get the amount in 5 minutes
+scam	loan	Pre approved loan at 1% interest, no CIBIL check. Send Aadhaar, PAN and advance GST charge on WhatsApp 9000000014
+scam	loan	You did not repay the loan. We will send your photos to all your contacts if you do not pay Rs 7,000 in 1 hour
+scam	loan	Bina guarantee 2 lakh ka loan turant. File charge 1200 rupaye pehle jama kare. Call 9000000015
+scam	loan	PM Mudra loan passed for you. Deposit insurance fee Rs 3,150 today to receive 10 lakh in your account
+scam	loan	Your loan is sanctioned. To release the money transfer the first EMI in advance to this UPI id loanhelp@okpay
+scam	invest	Join our VIP stock group. Guaranteed 30% return every month. Limited seats, join Telegram link now
+scam	invest	Invest Rs 1,000 today and get Rs 10,000 in 3 hours. 100% safe crypto trading, proof available
+scam	invest	SEBI registered expert gives sure shot IPO allotment. Install our trading app from http://vip-trade.example and deposit funds
+scam	invest	Paisa double scheme! 21 din me paisa double guarantee. Aaj hi join kare 9000000016
+scam	invest	Your trading account shows profit of Rs 8,40,000. Pay 20% tax first to withdraw the amount
+scam	invest	Sir, my uncle works at the exchange and gives inside tips. You can start with 10,000 and earn daily profit, fully risk free
+scam	apk	Your traffic challan of Rs 500 is pending. Download RTO_Challan.apk to view and pay
+scam	apk	Install this customer support app so we can fix your UPI problem. Open AnyDesk and tell me the 9 digit code
+scam	apk	Wedding invitation! Open the card to see date and place Invitation_Card.apk
+scam	apk	PM Kisan yojana ki 6000 ki kist pane ke liye app install kare PMKisan.apk
+scam	apk	Dear customer update your bank app to continue. New version SBI_YONO_update.apk
+scam	apk	For quick refund install TeamViewer QuickSupport from play store and share your screen with our agent
+scam	govt	Income Tax Department: You are eligible for a refund of Rs 15,490. Submit bank account details to receive http://itr-refund.example
+scam	govt	Your FASTag KYC is incomplete and will be blacklisted today. Update vehicle details at http://fastag-kyc.example
+scam	govt	Your vehicle has an unpaid traffic fine. Pay immediately to avoid court case http://echallan-pay.example/v
+scam	govt	Government is giving free laptop to all students. Register now, only today http://free-laptop.example and share in 5 groups
+scam	govt	Ration card band hone wala hai. Aaj hi link par click karke Aadhaar verify kare http://ration.example
+scam	govt	EPFO: Your PF amount Rs 84,300 is ready to claim. Click and login with UAN and password http://pf-claim.example
+scam	govt	PM scheme me har mahila ko 5000 rupaye mil rahe hai. Form bharne ke liye link khole aur bank detail dale http://pm-yojna.example
+scam	sim	Your SIM will be deactivated in 24 hours. Upgrade to 5G by replying with your SIM number and OTP
+scam	sim	Airtel customer, free 3 months recharge for everyone. Click the link and forward to 15 people http://free-recharge.example
+scam	sim	Jio 5G upgrade ke liye *401*9000000017# dial kare, turant activate hoga
+scam	sim	Your eSIM request is received. Forward the QR email to our executive or your number will stop working
+scam	family	Hi mom, my phone broke, this is my new number. I need Rs 12,000 urgently for fees, please send on this UPI
+scam	family	Hello uncle, pehchana? Main aapke bhai ka beta. Hospital me hu, jaldi 10000 bhej do kal wapas kar dunga
+scam	family	This is your boss. I am in a meeting and cannot talk. Buy 5 Amazon gift cards of Rs 5,000 and send me the codes quickly
+scam	family	Dear, I am coming to India with gifts and stuck at Delhi airport customs. Please pay Rs 35,000 to help me
+scam	family	Hey it's Rohit from college, my UPI is not working. Can you send 8000 to this number right now, will return in 1 hour
+genuine	bank	Rs 450.00 debited from A/c XX4321 on 12-10-26 to VPA grocery@okbank. UPI Ref 612345678901. Not you? Call the number on the back of your card
+genuine	bank	Your a/c XX7788 is credited with Rs 25,000.00 on 01-11-26 by NEFT from ACME PVT LTD. Avl bal Rs 41,230.55
+genuine	bank	Dear customer, Rs 2,000 withdrawn from ATM on 05-11-26 from A/c XX1290. Available balance Rs 8,765
+genuine	bank	Your credit card statement is generated. Total due Rs 6,540, minimum due Rs 330, due date 18-11-26
+genuine	bank	Payment of Rs 6,540 received on your credit card ending 8821. Thank you
+genuine	bank	Your fixed deposit of Rs 50,000 will mature on 20-12-26. Visit your branch or use net banking for renewal
+genuine	bank	EMI of Rs 3,210 for loan XX5567 is due on 05-12-26. Please keep enough balance in your account
+genuine	bank	Bank holiday notice: our branches will be closed on Friday for Diwali. ATM and net banking will work as usual
+genuine	bank	We never ask for your OTP, PIN or CVV. Do not share them with anyone, even if the caller says they are from the bank
+genuine	bank	Your cheque book request is received and will reach your registered address in 7 working days
+genuine	bank	Your KYC details were updated successfully at the branch on 14-11-26. No further action is needed
+genuine	bank	Reminder: periodic KYC is due by 31-03-27. Please visit your home branch with your documents. We do not send links for KYC
+genuine	bank	Interest of Rs 212 credited to savings account XX4321 for the quarter ended September
+genuine	bank	Aapke khate XX9087 me Rs 1,200 jama hue hai. Uplabdh shesh rashi Rs 5,430
+genuine	bank	आपके खाते XX4410 से 500 रुपये निकाले गए हैं। उपलब्ध शेष राशि 7,250 रुपये है
+genuine	bank	Your debit card ending 1122 was used for Rs 899 at BIG BAZAAR on 11-11-26. If not done by you, block the card in the app
+genuine	otp	482913 is your OTP for login. It is valid for 10 minutes. Do not share it with anyone
+genuine	otp	Your OTP for transaction of Rs 1,299 at AMAZON is 730152. Never share this code with anyone. Bank will not call for it
+genuine	otp	Use 5521 to verify your mobile number on Swiggy. Please do not share
+genuine	otp	OTP is 908771 for Aadhaar authentication. Valid for 10 mins. UIDAI
+genuine	otp	Your WhatsApp code: 381-442. Don't share this code with others
+genuine	otp	Aapka OTP 662190 hai. Ise kisi ke saath share na kare
+genuine	otp	आपका ओटीपी 448201 है। इसे किसी के साथ साझा न करें
+genuine	otp	Show OTP 4471 to the delivery partner only when you receive your parcel
+genuine	otp	G-551028 is your Google verification code
+genuine	otp	IRCTC login code is 77120. If you did not request this, please ignore this message
+genuine	delivery	Your order has been shipped and will arrive by Tuesday. Track it in the app
+genuine	delivery	Out for delivery: your package will reach you today between 2 pm and 5 pm. Keep Rs 649 ready for cash on delivery
+genuine	delivery	Delivered: your parcel was handed to the security guard at 1:15 pm. Rate your experience in the app
+genuine	delivery	We tried to deliver your order today but nobody was home. We will try again tomorrow morning
+genuine	delivery	Your refund of Rs 799 for the returned shoes has been processed. It will show in your account in 3 to 5 days
+genuine	delivery	Speed Post article EA123456789IN has been dispatched from Chennai and is on the way to Lucknow
+genuine	delivery	Your food order is being prepared and will reach in 30 minutes
+genuine	delivery	Aapka order kal tak pahunch jayega. App me track kare
+genuine	bill	Your electricity bill for November is Rs 1,840. Due date 22-12-26. Pay through the official app or at the counter
+genuine	bill	Payment of Rs 1,840 for electricity consumer number 10023456 is successful. Thank you
+genuine	bill	Planned maintenance: power supply in your area will be off from 10 am to 2 pm on Sunday. Sorry for the inconvenience
+genuine	bill	Your broadband plan expires in 3 days. Recharge in the app to continue the service
+genuine	bill	Recharge of Rs 299 successful. Validity 28 days, 1.5 GB per day. Enjoy
+genuine	bill	You have used 90% of your daily high speed data
+genuine	bill	Bijli ka bill 1,120 rupaye hai. Aakhri tareekh 15 December. Kripya samay par bhugtan kare
+genuine	bill	Your gas cylinder booking is confirmed. Delivery expected in 2 days. Price Rs 903
+genuine	bill	School fee for the term is Rs 12,500. Please pay at the school office or on the parent portal before 10 January
+genuine	bill	Your FASTag was charged Rs 85 at Krishnagiri toll plaza. Balance Rs 415
+genuine	bill	FASTag balance is low. Please recharge through your bank app before your next trip
+genuine	bill	बिजली का बिल 980 रुपये है। अंतिम तिथि 20 दिसंबर है। कृपया समय पर भुगतान करें
+genuine	travel	PNR 4512345678, Train 12621, 24-12-26, S5 32, Chart prepared. Have a safe journey
+genuine	travel	Your flight to Delhi is delayed by 40 minutes. New departure time 18:25 from gate 12
+genuine	travel	Your cab has arrived. Driver Suresh, white Dzire. Share the ride PIN 4410 with the driver to start the trip
+genuine	travel	Bus ticket confirmed: Chennai to Bengaluru, 10 pm, seat 14. Boarding point Koyambedu
+genuine	travel	Hotel booking confirmed for 2 nights from 5 January. Check in after 12 noon. Carry a photo ID
+genuine	travel	Your appointment with Dr Mehta is on Monday at 11 am. Reply 1 to confirm or 2 to cancel
+genuine	promo	Flat 40% off on winter wear this weekend at our store. Visit us at Phoenix Mall. T&C apply
+genuine	promo	New menu is here! Get Rs 100 off on orders above Rs 499 in the app. Use code TASTY
+genuine	promo	Our year end sale starts tomorrow. Members get early access from 8 am
+genuine	promo	Thank you for shopping with us. You earned 45 points on today's bill
+genuine	promo	Diwali dhamaka: sabhi mithai par 10% ki chhoot. Aaj hi dukan par aaye
+genuine	promo	Recharge with Rs 666 and get 84 days validity with 1.5 GB per day. Available in the app and at stores
+genuine	promo	Admissions open for the 2027 batch. Visit the campus or our website for the prospectus
+genuine	college	Semester exam timetable is out. Check the student portal. Hall tickets can be downloaded from Monday
+genuine	college	Reminder: project review on Thursday at 10 am in lab 3. Bring the report and the demo
+genuine	college	Tomorrow's 9 am class is cancelled. Sir will take an extra class on Saturday
+genuine	college	Guys who has the DBMS notes for unit 3? please send in the group
+genuine	college	Your internship interview is scheduled for Friday at 3 pm on Google Meet. The link is in your calendar invite
+genuine	college	Library book due date is 18 December. Please return or renew it to avoid a fine of Rs 2 per day
+genuine	college	Placement cell: Infosys drive on 12 January. Register on the college portal before 5 January. There is no fee
+genuine	college	Kal ka lab record complete kar lena, ma'am check karengi
+genuine	personal	Reached home safely. Will call you after dinner
+genuine	personal	Bhai kal cricket khelne aa raha hai kya? 6 baje ground pe milte hai
+genuine	personal	Mummy ne bola hai aate time doodh aur bread le aana
+genuine	personal	I sent you 500 for yesterday's lunch, check your GPay
+genuine	personal	Can you send me 200 for the cab? I will give it back tomorrow in class
+genuine	personal	Happy birthday! Have a great year ahead. Party kab de raha hai?
+genuine	personal	Did you pay the rent this month? The owner was asking papa about it
+genuine	personal	Please call me when you are free, need to talk about the weekend plan
+genuine	personal	Train late hai, 9 baje tak pahunchunga. Khana kha lena
+genuine	personal	Congrats on the new job! So happy for you, treat pending
+genuine	personal	मैं घर पहुंच गया हूं। खाना खाकर फोन करता हूं
+genuine	personal	The electrician will come today at 4, please be at home and keep the money ready
+genuine	personal	My new number is this one, save it. Old one will stop next week. See you on Sunday
+genuine	personal	Papa asked for your account number so he can transfer the hostel fees, call him once
+genuine	office	Salary for November has been credited. The payslip is available on the HR portal
+genuine	office	Team meeting moved to 4 pm. Please update the sheet before that
+genuine	office	Your leave for 24 and 26 December is approved
+genuine	office	IT notice: your laptop password expires in 5 days. Change it from the company settings page. IT will never ask for your password
+genuine	office	Dear applicant, we have received your application for software intern. We will contact you by email if shortlisted
+genuine	govt	Voter awareness: check your name in the electoral roll at your nearest booth or on the official website
+genuine	govt	Your passport application has been received. Police verification will be done at your address in the next few days
+genuine	govt	Heavy rain warning for your district till tomorrow evening. Stay indoors and avoid low lying areas
+genuine	govt	Beware of fraud calls. Police never arrest anyone on video call. Report cyber fraud on 1930
+genuine	govt	Your income tax return for AY 2026-27 has been processed. Login to the official portal to view the intimation
+genuine	govt	Polio vaccination camp on Sunday at the primary school from 8 am to 5 pm. It is free
+genuine	govt	Your driving licence renewal is approved and will be sent by post
+genuine	shop	Your bike is ready after service. Bill amount Rs 1,650. Please collect before 7 pm
+genuine	shop	Tailor: your suit is ready. You can pick it up any time tomorrow
+genuine	shop	Your lab test report is ready. Please collect it from the counter or download from the patient portal
+genuine	shop	Medicine order packed. Total Rs 412. Pay by cash or UPI at the shop
+scam	kyc	Your YONO account is locked from tonight. Update PAN details using this link to continue service http://yono-user.example/in
+scam	kyc	Dear customer bank app will stop working today, complete e-KYC with our officer on 9000000031
+scam	otp	Madam a wrong payment is going from your account, quickly tell me the number that came in SMS so I can stop it
+scam	refund	Bhaiya aapki purani bike pasand aayi. Advance bhej raha hu, bas QR scan karke apna UPI PIN daal do
+scam	refund	Your bus ticket cancellation money is waiting. Approve the collect request in your UPI app to receive Rs 890
+scam	electricity	Power cut notice: last month payment not found. Supply stops at 8.30 pm today. Speak to line officer 9000000032
+scam	courier	Your parcel address has a wrong pin code. Fix it and pay Rs 11 here http://parcel-in.example/fix
+scam	courier	Airport cargo: gold and dollars are in your box from UK friend. Clear the duty of Rs 27,000 today
+scam	arrest	You are being watched by the enforcement department. Keep your camera on, do not leave the room and move the savings for checking
+scam	arrest	Court summons on your ID for illegal SMS. Call the officer in the next hour or police will come to your home 9000000033
+scam	job	Simple online work, rate restaurants on Google Maps and receive Rs 200 each. 2 hours a day gives 4000. Text me on Telegram
+scam	job	Railway me pakki naukri. Form aur training ke 4500 rupaye bhejiye, joining letter agle hafte
+scam	lottery	Aapke SIM ko 15 lakh ka lucky draw laga hai, paise lene ke liye is number par WhatsApp call kare 9000000034
+scam	loan	Get 3 lakh personal loan in ten minutes on Aadhaar only. Small file fee has to be sent first
+scam	invest	My teacher's trading group made 5 times profit last week. Add 20,000 and he will grow it with zero risk
+scam	apk	View your unpaid challan photo by installing this file mParivahan_v2.apk
+scam	apk	Refund team here. Please open the screen sharing app and read out the code shown on top
+scam	govt	Subsidy of Rs 2,400 is approved for your gas connection. Enter account number and debit card details at http://lpg-money.example
+scam	sim	Telecom office: all your SIM cards get cut in two hours for bad activity, press 0 to speak with an agent
+scam	family	Papa phone kho gaya, dost ke number se message kar raha hu. College fees ka last din hai, 15000 is number pe bhej do
+scam	family	Hi, are you busy? I need you to get some Google Play cards for a client. Send photos of the codes, I will pay you back today
+genuine	bank	INR 1,150.00 spent on your card XX3344 at INDIAN OIL on 03-12-26. Limit available INR 48,200
+genuine	bank	UPI mandate of Rs 149 for Spotify will be debited on 09-12-26. You can manage it in your UPI app
+genuine	bank	Your new debit card has been sent by Speed Post. Set the PIN at any of our ATMs after you get it
+genuine	bank	Your account XX5521 has insufficient balance for the EMI of Rs 2,300. Please add money by tomorrow
+genuine	otp	115820 is the OTP to reset your password. If this was not you, change your password. Do not tell this code to anyone
+genuine	otp	Give code 7723 to the Zepto rider when he reaches your door
+genuine	delivery	The seller has accepted your return. Pickup is on Wednesday and the money goes back to your card after a check
+genuine	delivery	Courier boy is near your gate, please collect the parcel
+genuine	bill	Water bill of Rs 310 is unpaid. Last date is 28 December. Pay at the ward office or on the city website
+genuine	bill	Your prepaid pack ends today. Recharge now to keep getting calls and data
+genuine	travel	Metro card topped up with Rs 200. New balance Rs 263
+genuine	travel	Gate has changed for flight 6E 512. Please go to gate 7. Boarding closes at 14:10
+genuine	promo	Buy 1 get 1 free on all pizzas this Wednesday. Order in the app or walk in
+genuine	college	Fees for the NPTEL exam must be paid on the portal by 20 January, otherwise your registration is cancelled
+genuine	college	Bro assignment ka last date kal hai, tune submit kiya kya?
+genuine	personal	Beta khana khaya? Time mile to phone karna
+genuine	personal	Urgent, please pick up the phone, we are waiting outside your hostel
+genuine	personal	Yaar mera UPI nahi chal raha, canteen me 60 rupaye de dena, kal de dunga
+genuine	office	Please share the bank details form and a PAN copy with HR on your joining day
+genuine	govt	Cyber police advice: never enter your UPI PIN to receive money. Call 1930 if you are cheated
+genuine	shop	Your spectacles are ready. Balance to pay is Rs 700. Shop is open till 9 pm
+genuine	bank	Rs 1,250 paid to Sharma Kirana via UPI from A/c XX2210. UPI Ref 634512347788. If not done by you, call the bank
+genuine	bank	Money received! Rs 300 from Ankit Verma in your account XX2210 by UPI
+genuine	bank	Your autopay of Rs 499 for Netflix was successful on 02-12-26 from A/c XX2210
+genuine	bank	Cheque number 000123 for Rs 8,000 has been cleared from your account XX9087
+genuine	bank	Aapke khate se Rs 700 kate hai ATM nikasi ke liye. Shesh Rs 3,310
+genuine	otp	Dear customer, 220915 is the OTP for your UPI registration. Do not disclose it to anyone
+genuine	otp	Your verification code is 90871. It expires in 5 minutes
+genuine	otp	आपका कोड 5527 है। यह 10 मिनट तक मान्य है। किसी को न बताएं
+genuine	delivery	Your parcel is at the nearest hub and will be delivered tomorrow by 6 pm
+genuine	delivery	Order cancelled as you asked. Rs 349 will return to your original payment method in 5 working days
+genuine	bill	Your postpaid bill of Rs 589 is ready. Due on 21-12-26. View it in the app
+genuine	bill	Aapka mobile recharge 239 rupaye ka safal raha. Validity 28 din
+genuine	promo	Weekend offer: 20% off on haircut and facial. Call the salon to book your slot
+genuine	promo	Order groceries before 10 pm today and get free delivery in the app
+genuine	college	Fee payment for next semester is open till 30 December. Pay on the student portal only
+genuine	college	Hackathon registration closes tonight at 11.59 pm. Submit your team form on the college site
+genuine	personal	Bhai kal ke movie ka 250 bhej dena mere GPay pe
+genuine	personal	मम्मी पूछ रही हैं कि तुम कब आओगे। टिकट करा लिया क्या
+genuine	personal	Jaldi aa ja yaar, sab wait kar rahe hai. Cake abhi kaatna hai
+genuine	personal	Can you call me right now? I am locked out of the room and the keys are with you
+genuine	office	Client call at 5 pm today. Please send me the final report before that
+genuine	govt	Do not click on unknown links. Banks never ask for PIN or OTP on phone. Issued in public interest
+genuine	govt	किसी को भी अपना ओटीपी या पिन न बताएं। साइबर ठगी की शिकायत 1930 पर करें
+genuine	shop	Your phone repair is complete. Charges Rs 1,200. Shop closes at 8 pm today
+scam	kyc	Aapka PhonePe account block ho gaya hai. KYC ke liye Aadhaar aur PAN ki photo is number par WhatsApp kare 9000000041
+scam	kyc	Net banking will be suspended tonight. Login and confirm your user id and password http://netbank-secure.example
+scam	otp	Hello sir, SIM port request received on your number. Read me the OTP to stop it
+scam	otp	Aapke account me galat login hua hai, rokne ke liye OTP bhejiye
+scam	refund	Your cashback of Rs 1,200 is ready. Accept the request and put your PIN to add it in bank
+scam	refund	पैसे पाने के लिए क्यूआर कोड स्कैन करें और अपना यूपीआई पिन डालें
+scam	electricity	Meter update pending, light will go off at 10 pm. Send Rs 5 on this link and call technician 9000000042
+scam	courier	आपका पार्सल रुका हुआ है। पता अपडेट करने के लिए 10 रुपये भेजें http://dak-seva.example
+scam	arrest	Your bank account is used for terror funding. Join the video call with the officer now, telling your family is not allowed
+scam	job	Earn while you sleep. Work 1 hour on mobile and get 2,000 per day in your UPI. Limited seats
+scam	loan	Loan amount is ready but your account number is wrong. Pay Rs 2,200 to correct it and get the money
+scam	invest	We copy trades from top brokers. Put in 5,000 and withdraw 25,000 on Friday, guaranteed
+scam	lottery	Your WhatsApp number won a car in the festival contest. Pay RTO tax first to get it delivered
+scam	family	Beta main tumhare papa ka dost, unhone bola tha 7000 bhej do is number par, wo busy hai

@@ -1,0 +1,72 @@
+{
+  "holdout_public_data_only": {
+    "scams": {
+      "total": 20,
+      "scam": 2,
+      "careful": 7,
+      "clear": 11
+    },
+    "genuine": {
+      "total": 20,
+      "scam": 2,
+      "careful": 9,
+      "clear": 9
+    }
+  },
+  "indian_cv": {
+    "scams": {
+      "total": 125,
+      "scam": 122,
+      "careful": 3,
+      "clear": 0
+    },
+    "genuine": {
+      "total": 142,
+      "scam": 3,
+      "careful": 8,
+      "clear": 131
+    }
+  },
+  "unseen_type": {
+    "scams": {
+      "total": 125,
+      "scam": 110,
+      "careful": 12,
+      "clear": 3
+    },
+    "genuine": {
+      "total": 0,
+      "scam": 0,
+      "careful": 0,
+      "clear": 0
+    }
+  },
+  "holdout": {
+    "scams": {
+      "total": 20,
+      "scam": 8,
+      "careful": 7,
+      "clear": 5
+    },
+    "genuine": {
+      "total": 20,
+      "scam": 3,
+      "careful": 2,
+      "clear": 15
+    }
+  },
+  "uci": {
+    "scams": {
+      "total": 131,
+      "scam": 110,
+      "careful": 16,
+      "clear": 5
+    },
+    "genuine": {
+      "total": 904,
+      "scam": 5,
+      "careful": 23,
+      "clear": 876
+    }
+  }
+}

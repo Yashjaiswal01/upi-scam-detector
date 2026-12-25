@@ -1,0 +1,41 @@
+label	type	text
+scam	kyc	Attention: your UPI service stops from midnight as details are old. Renew here http://upi-renew.example
+scam	kyc	Axis customer care: your account shows dormant. Reply with date of birth and ATM card number to make it active
+scam	otp	Ma'am I am from the gas agency, a number has come on your phone for subsidy, can you read it to me?
+scam	otp	Aapka parcel cancel karna hai to jo code aaya hai wo delivery wale bhaiya ko phone par batana
+scam	refund	Hello I am buying your fridge from OLX. I have sent 1 rupee, now scan the second code to get the full 9,000
+scam	refund	We charged you twice for the movie. For getting it back open Google Pay, go to pay option and type 4999
+scam	electricity	Respected sir, line of your house going to be removed today 7 pm. Kindly ring Mr Sharma 9000000051 with last receipt
+scam	courier	Sorry we missed you! Choose a new delivery slot, small fee of Rs 30 applies http://dtdc-slot.example
+scam	arrest	Hello, this is Inspector Vijay. Your phone number was used to send threats. Do not hang up, we are recording your statement on Skype
+scam	job	We saw your profile on Naukri. Give 5 star rating to hotels and get paid the same day. Join our Telegram channel
+scam	job	Airport ground staff vacancy, 12th pass, 28,000 salary. Uniform ke liye 1,850 bhejna hoga
+scam	lottery	KBC se bol rahe hai, aapke number par 25 lakh lage hai. Manager Rana Pratap se WhatsApp par baat kare
+scam	loan	Loan chahiye? Aadhaar bhejo aur 10 minute me paisa. Pehle 999 agreement ka dena hoga
+scam	invest	Hi this is Emily, we met on Instagram. I make money with gold trading, I can teach you, start with only 10,000
+scam	apk	Kindly install the attached file to check your electricity subsidy status bijli_subsidy.apk
+scam	govt	Traffic police: 2 challans unpaid on your bike. Licence will be cancelled. Pay at http://parivahan-fine.example
+scam	family	Didi mera phone paani me gir gaya. Ye dost ka number hai. 5000 chahiye abhi, shaam ko de dungi
+scam	family	Good morning, Principal here. Are you free? I need a favour, get me 3 gift vouchers and send pictures
+scam	sim	आपका सिम कार्ड आज बंद हो जाएगा। चालू रखने के लिए 9000000052 पर कॉल करके आधार नंबर बताएं
+scam	otp	खाते से 9,999 रुपये कट रहे हैं। रोकने के लिए मोबाइल पर आया नंबर तुरंत बताइए
+genuine	bank	Sent Rs 80.00 from HDFC Bank A/C *4410 to CHAI POINT on 14/12/26. Ref 634899120045. Not you? SMS BLOCK UPI to 7308080808
+genuine	bank	Your a/c is short of the minimum balance by Rs 1,100. Charges may apply from next month
+genuine	bank	Locker rent of Rs 2,360 will be deducted on 1 January. Please keep funds ready
+genuine	bank	Your card will expire in January. A new one is on the way to your registered address
+genuine	otp	604418 is your Zomato login OTP. We will never call you to ask for it
+genuine	otp	Code 3390 for your cylinder delivery. Tell it to the delivery man after you get the cylinder
+genuine	delivery	Sorry, your order is running late because of rain. New time 8.45 pm
+genuine	delivery	Hi, I am the delivery person from Flipkart. I am at the main gate, please come down
+genuine	bill	Your electricity bill is overdue by 5 days. Please pay Rs 2,150 to avoid a late fee. Use any UPI app or visit the office
+genuine	bill	Dear parent, bus fee for January is pending. Kindly clear it by Friday
+genuine	travel	Your bus leaves at 21:30 from Majestic. Conductor number 9000000053
+genuine	travel	Waitlisted ticket not confirmed. Refund of Rs 1,085 will be credited to your account in 3 days
+genuine	promo	Win every match day! Play the quiz in our app and collect points
+genuine	promo	Last day of the book fair. Entry free for students with ID card
+genuine	college	Exam form me galti hai to aaj 5 baje tak office me aakar sahi karwa lo
+genuine	college	Send me your Aadhaar and photo for the college trip list, sir needs it by evening
+genuine	personal	Yaar urgent hai, assignment ka PDF bhej de please
+genuine	personal	पापा ने कहा है कि बिजली का बिल आज जमा कर देना
+genuine	office	Welcome aboard! Complete your joining form and submit documents to HR on day one
+genuine	govt	Blood donation camp tomorrow at the town hall. Call 9000000054 to register

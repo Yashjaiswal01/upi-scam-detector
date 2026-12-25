@@ -1,0 +1,4 @@
+data/uci_sms.tsv
+__pycache__/
+.venv/
+.DS_Store
